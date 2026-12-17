@@ -1,1 +1,1 @@
-{"v": 1, "cmds": {"3YSJ-V53K-TYTP-TVG5": {"aksi": "NONAKTIF", "t": "2026-12-17T04:51:08Z", "sig": "z86z7I4JQyJMRWJ6LkFAgFr04F7f9IxlZ51mFMo91RXKIOJm6oj4Gytc2JsegmyfYYN6fOD9ElwUPy56KR86Bg"}}}
+{"v": 1, "cmds": {"3YSJ-V53K-TYTP-TVG5": {"aksi": "HAPUS", "t": "2026-12-17T04:51:18Z", "sig": "i_zRwa84J6ckjrGzvQCAMd2eERqdQNpHRuFIIN446Dnqb4y2FfEZABTKZ36OyQjS_ePM_YgNl0edaVYWDhIVAg"}}}
